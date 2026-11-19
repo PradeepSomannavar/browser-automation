@@ -1,0 +1,12 @@
+[project]
+name = "browser-use-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "browser-use>=1.0.6",
+    "openai>=3.55.1",
+    "playwright>=1.65.2",
+    "python-dotenv>=1.2.4",
+]
